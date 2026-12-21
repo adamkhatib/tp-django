@@ -32,8 +32,13 @@ pour pouvoir la réutiliser sans django, par exemple dans un script python. c'es
 
 ## question 8
 
+- à cause des minuscules, la référence ne passe pas le convertisseur. django ne trouve aucune route et renvoie une 404.
+- la deuxième passe, mais le matériel n'existe pas. cette fois, c'est la vue `fiche` qui déclenche la 404.
 
 ## question 9
 
+on tombe sur la nouvelle vue avec `page="etat"`. `etat` est un slug valide et django s'arrête à la première route qui correspond.
 
 ## question 10
+
+sur mobile, l'appli attend du json. elle peut lire directement le message dans `erreur` au lieu de devoir le chercher dans une page html.

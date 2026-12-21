@@ -7,5 +7,5 @@ app_name = "reservations"
 urlpatterns = [
     path("", views.catalogue, name="catalogue"),
     path("categories/<slug:categorie>/", views.par_categorie, name="categorie"),
-    path("materiels/<str:reference>/", views.fiche, name="materiel"),
+    path("materiels/<reference:reference>/", views.fiche, name="materiel"),
 ]
