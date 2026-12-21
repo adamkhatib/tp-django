@@ -6,6 +6,8 @@ from reservations.convertisseurs import ReferenceConverter
 
 register_converter(ReferenceConverter, "reference")
 
+handler404 = views.page_404
+
 urlpatterns = [
     path("admin/", admin.site.urls),
     path("etat/", views.etat, name="etat"),

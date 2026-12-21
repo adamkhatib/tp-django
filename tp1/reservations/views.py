@@ -4,12 +4,14 @@ from django.http import Http404, HttpResponse, JsonResponse
 from django.shortcuts import render
 
 from .catalogue import MaterielIntrouvable, chercher, compter_par_categorie, filtrer
+from .decorateurs import chronometrer
 
 
 def etat(request):
     return HttpResponse("OK", content_type="text/plain")
 
 
+@chronometrer
 def catalogue(request):
     q = request.GET.get("q", "")
     contexte = {
@@ -58,3 +60,7 @@ def detail(request, reference):
         return JsonResponse({"erreur": "Matériel inconnu"}, status=404)
 
     return JsonResponse(asdict(materiel))
+
+
+def page_404(request, exception):
+    return render(request, "reservations/404.html", status=404)
