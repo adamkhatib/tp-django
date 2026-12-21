@@ -12,9 +12,11 @@ oui, la route existe toujours et la vue renvoie juste du texte. par contre, impo
 
 ## question 3
 
+pas besoin de vérifier le résultat avant d'utiliser `materiel.nom`. si la référence n'existe pas, on peut gérer ce cas dans le `except`.
 
 ## question 4
 
+il faut préciser `texte=` ou `categorie=`. du coup, `filtrer(texte="micro")` marche, mais `filtrer("micro")` donne une erreur.
 
 ## question 5
 
