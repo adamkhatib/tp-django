@@ -20,12 +20,15 @@ il faut préciser `texte=` ou `categorie=`. du coup, `filtrer(texte="micro")` ma
 
 ## question 5
 
+si on remplace `/materiels/` par `/fiches/` dans `urls.py`, on n'a rien à changer dans le html tant qu'on garde le même nom de route.
 
 ## question 6
 
+sans la référence dans le chemin, on ne sait pas quelle fiche ouvrir. si on enlève `?q=thinkpad`, on a toujours le catalogue, juste sans le filtre.
 
 ## question 7
 
+pour pouvoir la réutiliser sans django, par exemple dans un script python. c'est à la vue de transformer l'erreur en 404.
 
 ## question 8
 
