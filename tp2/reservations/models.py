@@ -43,3 +43,11 @@ class Materiel(models.Model):
 
     def get_absolute_url(self):
         return reverse("reservations:materiel", args=[self.reference])
+
+    def en_dict(self):
+        return {
+            "reference": self.reference,
+            "nom": self.nom,
+            "categorie": self.categorie.slug,
+            "en_service": self.etat == "en_service",
+        }

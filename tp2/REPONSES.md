@@ -12,9 +12,15 @@ en supprimant la catégorie « ordinateurs », j'aurais aussi supprimé les troi
 
 ## question 3
 
+juste `api_liste` et `api_detail` pour remplacer `asdict` par `en_dict()`. les autres vues appellent toujours les mêmes fonctions dans `catalogue.py`.
+
 ## question 4
 
+10 au total. une pour récupérer les 9 matériels, puis une par matériel pour lire sa catégorie, même quand plusieurs ont la même.
+
 ## question 5
+
+quand on parcourt le résultat, par exemple dans la boucle de `api_liste`. appeler `filtrer()` tout seul prépare la requête.
 
 ## question 6
 

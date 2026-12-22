@@ -1,5 +1,3 @@
-from dataclasses import asdict
-
 from django.http import Http404, HttpResponse, JsonResponse
 from django.shortcuts import render
 
@@ -49,12 +47,16 @@ def fiche(request, reference):
 
 
 def api_liste(request):
-    return JsonResponse({"materiels": [asdict(materiel) for materiel in filtrer()]})
+    materiels = []
+    for materiel in filtrer():
+        materiels.append(materiel.en_dict())
+    return JsonResponse({"materiels": materiels})
 
 
 def api_detail(request, reference):
     try:
-        return JsonResponse(asdict(chercher(reference)))
+        materiel = chercher(reference)
+        return JsonResponse(materiel.en_dict())
     except MaterielIntrouvable:
         return JsonResponse({"erreur": "Matériel inconnu"}, status=404)
 
