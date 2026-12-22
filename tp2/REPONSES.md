@@ -32,6 +32,8 @@ ici on compare deux dates sur une seule ligne. pour savoir si la caméra est dé
 
 ## question 8
 
+non, les étudiants passent par le site pour réserver. l'admin sert au personnel de l'école, par exemple pour mettre un ordinateur en maintenance.
+
 ## question 9
 
 ## question 10
