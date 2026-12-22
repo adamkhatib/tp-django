@@ -77,6 +77,8 @@ DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.sqlite3',
         'NAME': BASE_DIR / 'db.sqlite3',
+        # sqlite réserve l'écriture dès le début de la transaction
+        'OPTIONS': {'transaction_mode': 'IMMEDIATE'},
     }
 }
 

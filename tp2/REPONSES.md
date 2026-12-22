@@ -36,6 +36,12 @@ non, les étudiants passent par le site pour réserver. l'admin sert au personne
 
 ## question 9
 
+si la caméra est déjà prise, le site fait bien son travail en refusant la demande. une erreur, ce serait par exemple de ne plus pouvoir joindre la base.
+
 ## question 10
 
+les deux peuvent voir la caméra libre avant que la première demande soit enregistrée. on risque de la réserver deux fois pour les mêmes dates.
+
 ## question 11
+
+un mot de passe et un jeton de connexion.
