@@ -1,35 +1,29 @@
-# TP 2 · Réponses
+# tp 2 · réponses
 
-Binôme :
+binôme :
 
-## Question 1
+## question 1
 
+si je rajoute un champ sans lancer `makemigrations`, il n'y a pas de fichier pour ajouter la colonne. si j'oublie juste `migrate`, le fichier existe mais la colonne manque toujours dans la base.
 
-## Question 2
+## question 2
 
+en supprimant la catégorie « ordinateurs », j'aurais aussi supprimé les trois ordinateurs du catalogue.
 
-## Question 3
+## question 3
 
+## question 4
 
-## Question 4
+## question 5
 
+## question 6
 
-## Question 5
+## question 7
 
+## question 8
 
-## Question 6
+## question 9
 
+## question 10
 
-## Question 7
-
-
-## Question 8
-
-
-## Question 9
-
-
-## Question 10
-
-
-## Question 11
+## question 11
