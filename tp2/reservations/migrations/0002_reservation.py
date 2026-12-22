@@ -1,0 +1,30 @@
+import django.db.models.deletion
+from django.conf import settings
+from django.db import migrations, models
+
+
+class Migration(migrations.Migration):
+
+    dependencies = [
+        ('reservations', '0001_initial'),
+        migrations.swappable_dependency(settings.AUTH_USER_MODEL),
+    ]
+
+    operations = [
+        migrations.CreateModel(
+            name='Reservation',
+            fields=[
+                ('id', models.BigAutoField(auto_created=True, primary_key=True, serialize=False, verbose_name='ID')),
+                ('debut', models.DateField()),
+                ('fin', models.DateField()),
+                ('motif', models.CharField(max_length=200)),
+                ('statut', models.CharField(choices=[('en_attente', 'en attente'), ('validee', 'validée'), ('refusee', 'refusée'), ('annulee', 'annulée')], default='en_attente', max_length=20)),
+                ('creee_le', models.DateTimeField(auto_now_add=True)),
+                ('emprunteur', models.ForeignKey(on_delete=django.db.models.deletion.CASCADE, related_name='reservations', to=settings.AUTH_USER_MODEL)),
+                ('materiel', models.ForeignKey(on_delete=django.db.models.deletion.PROTECT, related_name='reservations', to='reservations.materiel')),
+            ],
+            options={
+                'constraints': [models.CheckConstraint(condition=models.Q(('fin__gte', models.F('debut'))), name='fin_apres_ou_egale_au_debut')],
+            },
+        ),
+    ]

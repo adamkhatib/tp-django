@@ -24,7 +24,11 @@ quand on parcourt le résultat, par exemple dans la boucle de `api_liste`. appel
 
 ## question 6
 
+depuis la console, je peux créer une réservation sans passer par la vue. avec la contrainte, la base refuse quand même une fin avant le début.
+
 ## question 7
+
+ici on compare deux dates sur une seule ligne. pour savoir si la caméra est déjà prise, il faudrait aussi regarder les autres réservations de cette caméra.
 
 ## question 8
 
