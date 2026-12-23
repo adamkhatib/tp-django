@@ -1,11 +1,12 @@
 # binôme
 
-adam khatib
+adam khatib · travail individuel
 
 ## qui a fait quoi
 
-| partie | écriture | relecture |
-| --- | --- | --- |
-| a · modèles et administration | | |
+pas de répartition ni de relecture en binôme.
+
+- a · modèles des idées et des votes, migration et administration
+- b · liste des idées et fiche de chaque idée
 
 ## ce qui ne marche pas, ou pas complètement
