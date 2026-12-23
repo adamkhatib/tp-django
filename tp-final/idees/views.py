@@ -1,10 +1,12 @@
 from django.contrib import messages
 from django.contrib.auth.decorators import login_required
+from django.core.exceptions import PermissionDenied
 from django.db.models import Count
 from django.shortcuts import get_object_or_404, redirect, render
+from django.views.decorators.http import require_POST
 
 from .forms import IdeeForm
-from .models import Idee
+from .models import Idee, Vote
 
 
 def liste(request):
@@ -34,3 +36,17 @@ def proposer(request):
         form = IdeeForm()
 
     return render(request, "idees/formulaire.html", {"form": form})
+
+
+@require_POST
+@login_required
+def voter(request, pk):
+    idee = get_object_or_404(Idee, pk=pk)
+    if idee.auteur == request.user:
+        raise PermissionDenied
+
+    vote, cree = Vote.objects.get_or_create(idee=idee, votant=request.user)
+    if not cree:
+        messages.info(request, "tu as déjà voté pour cette idée.")
+
+    return redirect("idees:detail", pk=idee.pk)

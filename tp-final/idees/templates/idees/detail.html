@@ -8,6 +8,12 @@
     <span>par {{ idee.auteur.username }} · {{ idee.get_statut_display }}</span>
     <p>{{ idee.description|linebreaksbr }}</p>
     <span class="votes">{{ nb_votes }} vote{{ nb_votes|pluralize }}</span>
+    {% if user.is_authenticated and user != idee.auteur %}
+      <form method="post" action="{% url 'idees:voter' idee.pk %}">
+        {% csrf_token %}
+        <button>Voter</button>
+      </form>
+    {% endif %}
   </article>
   <a href="{% url 'idees:liste' %}">retour aux idées</a>
 {% endblock %}
