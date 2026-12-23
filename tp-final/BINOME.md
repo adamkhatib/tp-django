@@ -1,11 +1,11 @@
-# Binôme
+# binôme
 
-Noms :
+adam khatib
 
-## Qui a fait quoi
+## qui a fait quoi
 
-Une ligne par partie (A à E) : qui l'a écrite, qui l'a relue. L'oral s'appuie sur cette répartition,
-mais chacun doit pouvoir expliquer tout le projet.
+| partie | écriture | relecture |
+| --- | --- | --- |
+| a · modèles et administration | | |
 
-## Ce qui ne marche pas, ou pas complètement
-
+## ce qui ne marche pas, ou pas complètement

@@ -1,3 +1,6 @@
-from django.contrib import admin  # noqa: F401
+from django.contrib import admin
 
-# Partie A : l'administration des idées
+from .models import Idee, Vote
+
+admin.site.register(Idee)
+admin.site.register(Vote)
